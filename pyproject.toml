@@ -1,0 +1,21 @@
+[project]
+name = "perturbalgebra"
+version = "0.3.0"
+description = "Combinatorial identifiability under sparse mechanism shift, with calibrated pairwise posteriors."
+authors = [{name = "Aayan Alwani"}]
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
