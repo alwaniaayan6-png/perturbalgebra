@@ -1,0 +1,41 @@
+# Data + large artifacts (not for version control)
+data/
+runs/
+logs/
+*.h5ad
+*.pt
+*.ckpt
+*.npy
+*.npz
+
+# Paper sources + build artifacts
+paper/
+docs/
+*.pdf
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+
+# Session / working notes
+HANDOFF_*.md
+SLEEP_*.md
+BACKLOG.md
+
+# Notebooks (exploratory)
+notebooks/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
